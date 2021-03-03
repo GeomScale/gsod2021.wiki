@@ -1,6 +1,19 @@
+# The documentation system
+
+We want to adopt the documentation system of [divio](https://documentation.divio.com/). According to this system there are four types of documentation:
+- learning-oriented *tutorials*
+- problem-oriented *how-to guides*
+- understanding-oriented *explanations*
+- information-oriented *technical reference*
+
+<img src="https://user-images.githubusercontent.com/3660366/109778361-67091680-7c0d-11eb-9be0-d343bdb44844.png" width="700" />
+
+# Instructions
+
 Project mentors, please edit this wiki page, and add your ideas to the table below.
 
 Technical writers, please look for a project that interests you in the table below.
+
 
  Proposal                        | Mentors                  |  
 ---------------------------------|--------------------------|  
