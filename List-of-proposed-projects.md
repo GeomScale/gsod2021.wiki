@@ -18,8 +18,8 @@ Technical writers, please look for a project that interests you in the table bel
  Proposal                        | Mentors                  |  
 ---------------------------------|--------------------------|  
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |  
-[Documentation for volesti](https://github.com/GeomScale/gsod2021/wiki/Documentation-for-volesti) | V Fisikopoulos, A Chalkis, E Tsigaridas |  
-[Tutorial in sampling based metabolic flux analysis in biology](https://github.com/GeomScale/gsod2021/wiki/Tutorial-in-sampling-based-metabolic-flux-analysis-in-biology) | E Tsigaridas, V Fisikopoulos, A Chalkis |  
+[Build volesti reference](https://github.com/GeomScale/gsod2021/wiki/Build-volesti-reference) | V Fisikopoulos, A Chalkis, E Tsigaridas |  
+[Tutorial in sampling based metabolic flux analysis in biology](https://github.com/GeomScale/gsod2021/wiki/Tutorial-in-sampling-based-metabolic-flux-analysis-in-biology) | H Zafeiropoulos, V Fisikopoulos, A Chalkis |  
 [Tutorial in financial modeling](https://github.com/GeomScale/gsod2021/wiki/Tutorial-in-financial-modeling) | A Chalkis, E Tsigaridas, V Fisikopoulos |  
  
 
