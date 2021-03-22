@@ -4,7 +4,7 @@ GeomScale's software package `volesti` provides efficient multidimensional sampl
 
 An introduction to `volesti` is of great interest as it concerns several diverged scientific and business communities. This documentation should explain how `volesti` can be used (a) to handle abstract geometric notions in practice, (b) to perform hard computations giving ordinary as well as extreme examples, and (c) to solve difficult problems presented in scientific and business applications.  
 
-In this project we want to focus on building a reference for the `volesti` interface to document all functions, classes etc. 
+In this project we want to focus on building a reference for the `volesti` interface to document all functions, classes etc. The R interface has a reference build by `roxygen`; see https://cran.r-project.org/web/packages/volesti/volesti.pdf.
 
 ## Related work
 
