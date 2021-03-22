@@ -4,6 +4,8 @@ GeomScale's software package `volesti` provides efficient multidimensional sampl
 
 An introduction to `volesti` is of great interest as it concerns several diverged scientific and business communities. This documentation should explain how `volesti` can be used (a) to handle abstract geometric notions in practice, (b) to perform hard computations giving ordinary as well as extreme examples, and (c) to solve difficult problems presented in scientific and business applications.  
 
+In this project we want to focus on building a reference for the `volesti` interface to document all functions, classes etc. 
+
 ## Related work
 
 See the [documentation of CGAL](https://www.cgal.org/documentation.html)
@@ -12,16 +14,15 @@ See the [documentation of CGAL](https://www.cgal.org/documentation.html)
 
 The project could be split in the following tasks:
 
-* Write a detailed documentation for the R version of `volesti`.  
-* Write a detailed documentation for the python version of `volesti`.  
-* Write a tutorial to explain how `volesti` can be used to solve several important applications.
+* Choose the documentation system e.g. doxygen / Sphinx(used by https://readthedocs.org) etc
+* Document the c++ interface of `volesti`
+* Get feedback, test, improve the documentation
 
 ## Expected impact
 
 This is an important project to communicate the usability and computational power that `volesti` could provide to scientific and business communities.
 
 ## Mentors
-Technical writers, please contact both mentors below after completing at least one of the tests below.
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an expert in mathematical software, computational geometry and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2019) and the R-project (2017-2019).
 
