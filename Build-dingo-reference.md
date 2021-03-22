@@ -24,7 +24,7 @@ This is an important project to communicate the usability and computational powe
 
 ## Mentors
 
-- [Haris Zafeiropoulos](https://hariszaf.github.io/) <haris-zaf at hcmr.gr> is a PhD candidate in microbial ecology and bioinformatics. His research focuses on organisms - environments - metabolic processes associations and microbial interactions by taking advantage of computational methods. He has been a contributor to the `volesti` project since 2020. 
+- [Haris Zafeiropoulos](https://hariszaf.github.io/) <haris.zafr at gmail.com> is a PhD candidate in microbial ecology and bioinformatics. His research focuses on organisms - environments - metabolic processes associations and microbial interactions by taking advantage of computational methods. He has been a contributor to the `volesti` project since 2020. 
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an expert in mathematical software, computational geometry and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2019) and the R-project (2017-2019).
 
