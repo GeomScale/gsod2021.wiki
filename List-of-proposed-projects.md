@@ -12,7 +12,7 @@ We want to adopt the documentation system of [divio](https://documentation.divio
 
 Project mentors, please edit this wiki page, and add your ideas to the table below.
 
-Technical writers, please look for a project that interests you in the table below.
+Technical writers, please look at the final project proposal [here](https://geomscale.github.io/GSoD-application).
 
 
  Proposal                        | Mentors                  |  
